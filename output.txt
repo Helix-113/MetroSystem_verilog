@@ -1,0 +1,11 @@
+Line 1: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=55
+Line 2: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=74
+Line 3: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=42
+Line 4: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=74
+Line 5: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=42
+Line 6: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=20
+Line 7: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=20
+Line 8: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=74
+Line 9: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=20
+Line 10: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=3a
+Line 11: an=1110 seg=00111111 led=01010000 buzz=0 lcd_data=20
